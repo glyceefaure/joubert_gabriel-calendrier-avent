@@ -5,7 +5,7 @@
 $messages = [
     1  => 'Joyeux 1er décembre !',
     2  => 'Un chocolat chaud en attendant le Père Noël.',
-    3  => 'Encore rien... à compléter !',
+    3  => 'encore 55 jours',
     4  => 'Encore rien... à compléter !',
     5  => 'Encore rien... à compléter !',
     6  => 'Encore rien... à compléter !',
