@@ -11,4 +11,4 @@ Ouvrez ensuite http://app-name:808X dans votre navigateur.
 ## Binôme
 
 - Élève 1 : abdillah dulcy
-- Élève 2 : _à compléter_
+- Élève 2 : joubert gabriel
